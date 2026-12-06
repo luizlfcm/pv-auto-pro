@@ -70,6 +70,7 @@ window.addEventListener('load',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||fu
 <style id="cro-v2">.hero-zero{font-size:23px;font-weight:800;color:var(--lime);margin-top:12px;line-height:1.2}.hero-benefits{list-style:none;padding:0;display:grid;gap:7px;margin:15px 0;color:var(--text);font-size:15px;line-height:1.45}.hero-benefits li{position:relative;padding-left:23px}.hero-benefits li::before{content:"✓";position:absolute;left:0;color:var(--lime);font-weight:800}.hero .hero-note{font-size:12px;line-height:1.5}.hero .lead{margin-top:12px}.cro-calc{border:1px solid var(--line);border-radius:18px;background:#0b1018;padding:22px;margin-top:24px}.cro-fields,.cro-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cro-fields label{display:grid;gap:6px;font-size:14px;font-weight:700}.cro-fields input{width:100%;min-height:48px;background:#182333;color:var(--text);border:1px solid #637188;border-radius:8px;padding:10px;font:inherit}.cro-results{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:18px}.cro-results div{padding:14px;border-radius:10px;background:#182333}.cro-results span{display:block;color:var(--muted);font-size:13px}.cro-results strong{display:block;color:var(--lime);font-size:24px;overflow-wrap:anywhere}.cro-calc .section-note{font-size:13px}.product p,.shot-cap,.proof-tile figcaption,.step-list p,.support-list span{font-size:14px}.section .lead{max-width:760px}.offer-list li{font-size:15px}.promo-track{animation:none;width:100%}.promo-copy{white-space:normal;justify-content:center;width:100%;padding:8px 12px;gap:8px;font-size:12px}.promo-copy[aria-hidden=true],.promo-toggle{display:none}.promo-window{mask-image:none}.hero-price{margin-top:15px}.hero-price strong{font-size:36px}.hero .btn-main{min-height:58px}.hero .hero-note{margin-top:9px}.section{padding:56px 0}.hero .expert-mini small{font-size:12px}.hero .expert-mini .accent{font-size:12px}.proof-tile figcaption{line-height:1.5}.offer-grid{align-items:start}.price-card{scroll-margin-top:20px}@media(max-width:680px){.brandbar{padding:12px 0}.hero{padding-top:9px}.hero h1{font-size:clamp(36px,10.5vw,43px);line-height:1.03}.hero-zero{font-size:20px;margin-top:8px}.hero .lead{font-size:16px;line-height:1.45;margin-top:10px}.hero-benefits{font-size:14px;gap:5px;margin:12px 0}.hero-price{margin:12px 0 10px}.hero-price strong{font-size:32px}.hero .hero-note{font-size:11px}.hero-grid{gap:24px}.section{padding:42px 0}.section .lead{font-size:16px;line-height:1.5}.cro-fields{grid-template-columns:1fr}.cro-calc{padding:16px}.product h3{font-size:15px}.product p{font-size:12px}.proof-tile{flex-basis:92%}.offer-list li{font-size:15px}.step-list p,.audience p,.tool p{font-size:15px}.promo-copy{font-size:11px}.hero-visual .expert-mini{margin-top:-38px}.quick-strip span{font-size:11px}}</style>
 <style id="cro-mobile-refine">
 .hero-eyebrow-mobile,.hero-cta-mobile{display:none}
+#hero-title{text-transform:uppercase}
 @media(max-width:680px){
  .promo{min-height:32px}
  .promo-copy{font-size:10px;line-height:1.35;letter-spacing:.35px;text-align:center;padding:7px 10px}
@@ -78,22 +79,22 @@ window.addEventListener('load',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||fu
  .brandbar .brand-name{font-size:14px}
  .brandbar .brand-name span{font-size:11px;line-height:1.3;letter-spacing:0}
  .hero{padding-top:10px}
- .hero-copy{text-align:center;width:100%;min-width:0}
- .hero-copy .lead{max-width:38ch;margin-inline:auto;text-align:center;text-wrap:pretty}
- .hero-copy .hero-zero{max-width:32ch;margin-inline:auto;text-wrap:balance}
- .hero-copy .hero-benefits{width:fit-content;max-width:100%;margin-inline:auto;text-align:left}
+ .hero-copy{text-align:left;width:100%;min-width:0}
+ .hero-copy .lead{max-width:100%;margin-inline:0;text-align:left;text-wrap:pretty}
+ .hero-copy .hero-zero{max-width:100%;margin-inline:0;text-wrap:pretty}
+ .hero-copy .hero-benefits{width:100%;max-width:100%;margin-inline:0;text-align:left}
  .hero-copy .hero-price{justify-items:center}
  .hero-copy .btn-main{margin-inline:auto;width:100%}
  .hero-copy .hero-note{margin-inline:auto;max-width:40ch;text-wrap:balance}
  .hero .eyebrow{font-size:11px;line-height:1.4;letter-spacing:1px;margin-bottom:10px}
  .hero-eyebrow-desktop,.hero-cta-desktop{display:none}
  .hero-eyebrow-mobile,.hero-cta-mobile{display:inline}
- .hero h1{font-size:clamp(29px,8.5vw,38px);line-height:1.08;letter-spacing:.05px}
- .hero h1 .hero-promise,.hero h1 .accent{display:block;text-wrap:balance}
- .hero h1 .accent{margin-top:3px}
- .hero-zero{font-size:17px;line-height:1.35;font-weight:650;color:var(--text);margin-top:12px}
- .hero .lead{font-size:15px;line-height:1.48;margin-top:10px}
- .hero-benefits{font-size:14px;line-height:1.4;gap:6px;margin:14px 0}
+ .hero h1#hero-title{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-transform:none;font-weight:800;font-size:clamp(27px,7.9vw,36px);line-height:1.16;letter-spacing:-.7px}
+ .hero h1 .hero-promise,.hero h1 .accent{display:block;text-wrap:pretty}
+ .hero h1 .accent{margin-top:0}
+ .hero-zero{font-size:16px;line-height:1.4;font-weight:650;color:var(--text);margin-top:12px}
+ .hero .lead{font-size:15px;line-height:1.5;margin-top:10px}
+ .hero-benefits{font-size:14px;line-height:1.45;gap:6px;margin:14px 0}
  .hero-benefits li{padding-left:21px}
  .hero-price{display:grid;grid-template-columns:1fr;justify-items:center;gap:3px;border-top:1px solid var(--line);padding-top:12px;margin:16px 0 12px;text-align:center}
  .hero-price .pill{display:none}
@@ -111,7 +112,7 @@ window.addEventListener('load',function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||fu
 <main id="conteudo">
 <section class="hero" id="inicio" aria-labelledby="hero-title"><div class="wrap">
  <div class="hero-grid"><div class="hero-copy"><span class="eyebrow"><span class="hero-eyebrow-desktop">RENDA EXTRA • EMPREENDEDORISMO • MERCADO AUTOMOTIVO</span><span class="hero-eyebrow-mobile">OPORTUNIDADE DE RENDA EXTRA</span></span>
- <h1 id="hero-title"><span class="hero-promise">CRIE SUA PRÓPRIA FONTE DE RENDA</span> <span class="accent">FABRICANDO PRODUTOS AUTOMOTIVOS.</span></h1>
+ <h1 id="hero-title"><span class="hero-promise">Crie sua própria fonte de renda</span> <span class="accent">fabricando produtos automotivos.</span></h1>
  <p class="hero-zero">Mesmo sem experiência e começando do zero!</p><p class="lead">Aprenda a fabricar <strong>shampoo, pretinho, desengraxante, limpa-baú e outros produtos</strong> que lava-jatos e estéticas automotivas precisam repor constantemente.</p>
  <ul class="hero-benefits"><li>80 fórmulas com ingredientes, medidas e preparo</li><li>Aplicativo + PDF e lista de fornecedores</li><li>Calculadora de custos e preços de venda</li><li>Suporte direto com engenheiro químico</li></ul>
  

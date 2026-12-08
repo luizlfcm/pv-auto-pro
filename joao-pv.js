@@ -18,7 +18,7 @@
       dica:'Dúvida antes de comprar? <b>Pergunte pra mim</b> 😊',dicaMs:12000,
       data:function(){return DADOS},can:function(){return false},
       open:function(){},go:function(){},install:function(){},
-      buy:function(){try{fbq('trackCustom','ViewOfferClick',{placement:'joaozinho'})}catch(e){}var offer=document.getElementById('oferta');if(offer){location.hash='oferta';offer.scrollIntoView({behavior:'smooth',block:'start'})}else{location.href=link()}},
+      buy:function(){try{fbq('trackCustom','ClickComprar',{content_name:'joaozinho'})}catch(e){}setTimeout(function(){location.href=link()},150)},
       onOpen:function(){try{fbq('trackCustom','JoaoAbriu')}catch(e){}},
       onMiss:function(q){
         if(enviados>=5)return;enviados++;

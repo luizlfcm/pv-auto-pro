@@ -9,14 +9,14 @@
 <meta name="facebook-domain-verification" content="oqf1281splh8tkcvsg0q5mm2iyjrzm" />
 
 <!-- Meta Pixel: somente com autorização e no domínio oficial -->
-<script src="/meta-consent.js"></script>
+<script src="/meta-consent.js?v=2"></script>
 <script>
 (function(){var started=false;function start(){if(started||location.hostname!=="formulaautopro.luverisgroup.com.br"||!window.LuverisConsent?.allowed())return;started=true;
 
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','991715813570421');
-window.srvEv=function(ev,id,data){try{setTimeout(function(){try{if(!window.LuverisConsent?.allowed())return;var m=document.cookie.match(/(?:^|; )_fbp=([^;]*)/),c=document.cookie.match(/(?:^|; )_fbc=([^;]*)/);fetch('https://pagamento.luverisgroup.com.br/api/evento',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({produto:'ap',evento:ev,id:id,url:location.origin+location.pathname,fbp:m?decodeURIComponent(m[1]):'',fbc:c?decodeURIComponent(c[1]):(new URLSearchParams(location.search).get('fbclid')?'fb.1.'+Date.now()+'.'+new URLSearchParams(location.search).get('fbclid'):''),valor:data&&data.value,metaConsentimento:true})})}catch(e){}},ev==='InitiateCheckout'?0:1200)}catch(e){}};
-window.pxEv=function(ev,data){var id=ev.slice(0,2).toLowerCase()+'_'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);try{fbq('track',ev,data||{},{eventID:id})}catch(e){}srvEv(ev,id,data)};
+window.srvEv=function(ev,id,data){try{setTimeout(function(){try{if(!window.LuverisConsent?.allowed())return;var m=document.cookie.match(/(?:^|; )_fbp=([^;]*)/),c=document.cookie.match(/(?:^|; )_fbc=([^;]*)/);fetch('https://pagamento.luverisgroup.com.br/api/evento',{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({produto:'ap',evento:ev,id:id,url:location.origin+location.pathname,fbp:m?decodeURIComponent(m[1]):'',fbc:c?decodeURIComponent(c[1]):(new URLSearchParams(location.search).get('fbclid')?'fb.1.'+Date.now()+'.'+new URLSearchParams(location.search).get('fbclid'):''),valor:data&&data.value,metaAdsAllowed:true,metaConsentimento:window.LuverisConsent?.status()==='sim'})})}catch(e){}},ev==='InitiateCheckout'?0:1200)}catch(e){}};
+window.pxEv=function(ev,data){if(!window.LuverisConsent?.allowed())return;var id=ev.slice(0,2).toLowerCase()+'_'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);try{fbq('track',ev,data||{},{eventID:id})}catch(e){}srvEv(ev,id,data)};
 pxEv('PageView');
 pxEv('ViewContent');
 
